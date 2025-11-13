@@ -50,6 +50,7 @@ int main(){
     }
     dfs(1,1);
     printf("%d",res);
+    cout<<1;
 
     return 0;
 }
