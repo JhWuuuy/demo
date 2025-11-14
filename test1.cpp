@@ -51,6 +51,7 @@ int main(){
     dfs(1,1);
     printf("%d",res);
     cout<<1;
+    cout<<2<<"i am the best,i will be success";
 
     return 0;
 }
