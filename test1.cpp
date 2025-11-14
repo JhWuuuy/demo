@@ -50,7 +50,9 @@ int main(){
     }
     dfs(1,1);
     printf("%d",res);
-    cout<<1;
+    cout<<1<<endl;
+    cout<<"学人精模仿者，没有心存善念之人，偷窥者，不注重他人感受之人，不尊重他人之人无边界感之人，必定受到果报"<<endl;
+    cout<<"feature2 of test1.cpp"<<endl;
 
     return 0;
 }
